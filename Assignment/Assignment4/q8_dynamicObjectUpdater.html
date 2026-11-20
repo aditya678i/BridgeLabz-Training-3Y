@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q8 – Dynamic Object Updater</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Edit User Object</h1>
+    <form id="userForm" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email">
+      </div>
+      <div class="field">
+        <label for="age">Age</label>
+        <input type="text" id="age" name="age">
+      </div>
+      <button type="submit">Update</button>
+      <div class="error-message" id="message"></div>
+    </form>
+
+    <h2>Updated user details</h2>
+    <table id="objectView"></table>
+
+    <h2>Object (JSON)</h2>
+    <div class="output" id="output"></div>
+  </div>
+  <script src="q8_dynamicObjectUpdater.js"></script>
+</body>
+</html>

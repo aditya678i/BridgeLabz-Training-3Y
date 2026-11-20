@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q9 – Shopping Cart</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Shopping Cart</h1>
+
+    <form id="itemForm" novalidate>
+      <div class="row">
+        <input type="text" name="itemName" placeholder="Item name">
+        <input type="text" name="price" placeholder="Price">
+        <input type="text" name="quantity" placeholder="Qty">
+      </div>
+      <div class="error-message" id="itemMessage"></div>
+      <button type="submit">Add Item</button>
+    </form>
+
+    <table>
+      <thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Subtotal</th></tr></thead>
+      <tbody id="itemsBody"></tbody>
+    </table>
+
+    <h2>Coupon</h2>
+    <form id="couponForm" novalidate>
+      <div class="row">
+        <input type="text" name="coupon" placeholder="SAVE20 or DISC10">
+        <button type="submit">Apply</button>
+      </div>
+    </form>
+    <div id="couponMessage"></div>
+
+    <div class="output" id="summary"></div>
+  </div>
+  <script src="q9_shoppingCart.js"></script>
+</body>
+</html>

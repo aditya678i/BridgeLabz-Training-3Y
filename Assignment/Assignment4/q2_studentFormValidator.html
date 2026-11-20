@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q2 – Student Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Student Registration</h1>
+    <form id="studentForm" novalidate>
+      <div class="field">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Aditya Singh">
+        <div class="error-message" id="nameError"></div>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" placeholder="example@domain.com">
+        <div class="error-message" id="emailError"></div>
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="text" id="phone" name="phone" placeholder="10 digit number">
+        <div class="error-message" id="phoneError"></div>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Abc@1234">
+        <div class="error-message" id="passwordError"></div>
+      </div>
+      <button type="submit">Register</button>
+    </form>
+    <div id="result"></div>
+  </div>
+  <script src="q2_studentFormValidator.js"></script>
+</body>
+</html>

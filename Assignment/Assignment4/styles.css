@@ -1,0 +1,80 @@
+/* Shared styles for all form-based questions (Q2, Q4, Q5, Q7, Q8, Q9) */
+* { box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f6fb;
+  color: #1f2430;
+  margin: 0;
+  padding: 24px 16px;
+}
+
+.card {
+  max-width: 460px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+h1 { font-size: 1.3rem; margin: 0 0 16px; }
+h2 { font-size: 1.05rem; margin: 20px 0 8px; }
+
+.field { margin-bottom: 14px; }
+label { display: block; font-weight: 600; margin-bottom: 4px; font-size: 0.9rem; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 9px 10px;
+  border: 2px solid #c8cdd8;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+input[type="checkbox"] { width: auto; }
+
+/* Validation states: green when valid, red when invalid */
+input.valid { border-color: #1a9f4b; }
+input.invalid { border-color: #d93025; }
+
+.error-message { color: #d93025; font-size: 0.82rem; min-height: 1.1em; margin-top: 3px; }
+
+button {
+  background: #3b5bdb;
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:hover { background: #2f4ac0; }
+
+.message { margin-top: 14px; padding: 10px 12px; border-radius: 8px; }
+.message.success { background: #e6f6ec; color: #11692f; }
+.message.error { background: #fdeceb; color: #a1261c; }
+
+.output {
+  margin-top: 16px;
+  background: #f0f2f8;
+  border-radius: 8px;
+  padding: 12px;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.9rem;
+  white-space: pre-wrap;
+}
+
+.ticket {
+  border: 2px dashed #3b5bdb;
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 16px;
+  background: #f7f9ff;
+}
+
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid #e3e6ee; font-size: 0.92rem; }
+.row { display: flex; gap: 8px; }
+.row input { flex: 1; }
