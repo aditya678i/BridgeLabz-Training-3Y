@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q3 - Multi-Step Form</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .step { display: none; }
+    .step.active { display: block; }
+    .step input { width: 100%; margin-top: 8px; }
+    .nav-btns { display: flex; gap: 10px; margin-top: 16px; }
+    .summary-box { display: none; background: #f8fafc; padding: 16px; border-radius: 8px; border: 1px solid #cbd5e1; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Q3: Multi-Step Form</h2>
+    <form id="multiStepForm">
+      <div class="step active" data-step="1">
+        <label for="stepName">Step 1: Full Name</label>
+        <input type="text" id="stepName" placeholder="Enter your name" />
+        <div class="error" id="errStep1"></div>
+      </div>
+      <div class="step" data-step="2">
+        <label for="stepEmail">Step 2: Email Address</label>
+        <input type="email" id="stepEmail" placeholder="Enter your email" />
+        <div class="error" id="errStep2"></div>
+      </div>
+      <div class="step" data-step="3">
+        <label for="stepPassword">Step 3: Password (min 6 chars)</label>
+        <input type="password" id="stepPassword" placeholder="Enter password" />
+        <div class="error" id="errStep3"></div>
+      </div>
+      <div class="nav-btns">
+        <button type="button" id="backBtn" class="secondary" style="display:none;">Back</button>
+        <button type="button" id="nextBtn">Next</button>
+      </div>
+    </form>
+    <div id="summaryBox" class="summary-box"></div>
+  </div>
+  <script src="q3_multiStepForm.js"></script>
+</body>
+</html>

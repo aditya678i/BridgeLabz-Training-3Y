@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q7 - Search Courses</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 650px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+    .course { padding: 10px; border: 1px solid #e2e8f0; margin: 6px 0; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q7: Search Courses</h2>
+    <input type="text" id="courseSearch" placeholder="Search courses..." />
+    <button id="clearSearchBtn">Clear Search</button>
+    <p>Matched Courses: <strong id="matchCount">5</strong></p>
+    <section id="courseList">
+      <div class="course">Full-Stack JavaScript</div>
+      <div class="course">Python for Data Science</div>
+      <div class="course">React &amp; Redux Mastery</div>
+      <div class="course">HTML5 &amp; CSS3 Bootcamp</div>
+      <div class="course">Node.js Backend Architecture</div>
+    </section>
+  </main>
+  <script src="q7_searchCourses.js"></script>
+</body>
+</html>

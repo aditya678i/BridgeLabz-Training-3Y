@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q9 - Multi-jQuery Widgets</title>
+  <!-- Load jQuery Version 1 (2.2.4) and Version 2 (3.7.1) -->
+  <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+  <script>var jqV1 = jQuery.noConflict(true);</script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>var jqV2 = jQuery.noConflict(true);</script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 700px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+    .slide { display: none; padding: 20px; background: #4f46e5; color: #fff; border-radius: 6px; text-align: center; }
+    .slide.active { display: block; }
+    .widget { padding: 12px; border: 1px solid #cbd5e1; margin: 10px 0; border-radius: 6px; cursor: pointer; }
+    .widget.active-widget { border-color: #4f46e5; background: #eef2ff; }
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); justify-content: center; align-items: center; }
+    .modal-box { background: #fff; padding: 20px; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q9: Multi-jQuery Widgets (noConflict)</h2>
+    <section id="carousel">
+      <div class="slide active">Slide 1: Analytics Overview</div>
+      <div class="slide">Slide 2: Server Health 99.9%</div>
+      <div class="slide">Slide 3: Active Users: 1,240</div>
+    </section>
+    <section style="margin-top:16px;">
+      <div class="widget" title="Tooltip: Shows CPU Load">Widget 1: CPU Monitor</div>
+      <div class="widget" title="Tooltip: Shows Memory Usage">Widget 2: Memory Monitor</div>
+      <button id="openModalBtn">Show Notification Modal (v2)</button>
+    </section>
+  </main>
+  <div class="modal" id="notifyModal">
+    <div class="modal-box">
+      <p>Notification handled by jQuery v2 (3.7.1)!</p>
+      <button id="closeModalBtn">Close</button>
+    </div>
+  </div>
+  <script src="q9_multiJqueryWidgets.js"></script>
+</body>
+</html>

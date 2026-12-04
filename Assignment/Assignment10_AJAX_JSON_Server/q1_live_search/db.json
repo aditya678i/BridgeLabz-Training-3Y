@@ -1,0 +1,9 @@
+{
+  "products": [
+    { "id": 1, "name": "Wireless Mouse", "price": 799, "image": "https://picsum.photos/seed/mouse/120" },
+    { "id": 2, "name": "Mechanical Keyboard", "price": 2499, "image": "https://picsum.photos/seed/keyboard/120" },
+    { "id": 3, "name": "USB-C Hub", "price": 1299, "image": "https://picsum.photos/seed/usbhub/120" },
+    { "id": 4, "name": "Laptop Stand", "price": 999, "image": "https://picsum.photos/seed/stand/120" },
+    { "id": 5, "name": "Noise Cancelling Headphones", "price": 4999, "image": "https://picsum.photos/seed/headphones/120" }
+  ]
+}

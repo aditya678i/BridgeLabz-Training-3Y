@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q6 - Event Subscription Panel</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 650px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+    .topic { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #e2e8f0; }
+    .msg { margin-top: 12px; color: #16a34a; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q6: Event Subscription Panel</h2>
+    <div style="margin-bottom:14px;">
+      <button id="subscribeAllBtn">Subscribe Notifications</button>
+      <button id="unsubscribeAllBtn">Unsubscribe Notifications</button>
+    </div>
+    <div style="margin-bottom:14px;">
+      <input type="text" id="newTopicInput" placeholder="New topic name..." />
+      <button id="addTopicBtn">Add Topic</button>
+    </div>
+    <section id="topicsList">
+      <div class="topic"><span class="topic-name">JavaScript Updates</span><button class="remove-topic">Remove</button></div>
+      <div class="topic"><span class="topic-name">React Releases</span><button class="remove-topic">Remove</button></div>
+      <div class="topic"><span class="topic-name">Node.js Security</span><button class="remove-topic">Remove</button></div>
+      <div class="topic"><span class="topic-name">CSS Tricks</span><button class="remove-topic">Remove</button></div>
+      <div class="topic"><span class="topic-name">AI News</span><button class="remove-topic">Remove</button></div>
+    </section>
+    <div id="statusArea"></div>
+  </main>
+  <script src="q6_eventSubscription.js"></script>
+</body>
+</html>

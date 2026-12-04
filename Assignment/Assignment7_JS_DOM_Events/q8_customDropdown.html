@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q8 - Custom Dropdown</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .dropdown { position: relative; display: inline-block; width: 240px; }
+    .dropdown-btn { width: 100%; text-align: left; display: flex; justify-content: space-between; align-items: center; }
+    .dropdown-menu { display: none; position: absolute; top: 105%; left: 0; width: 100%; background: #fff; border: 1px solid #cbd5e1; border-radius: 6px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); list-style: none; padding: 6px 0; margin: 0; }
+    .dropdown-menu.show { display: block; }
+    .dropdown-menu li { padding: 10px 14px; cursor: pointer; }
+    .dropdown-menu li:hover { background: #eef2ff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Q8: Custom Dropdown (No &lt;select&gt; Tag)</h2>
+    <div class="dropdown" id="customDropdown">
+      <button type="button" class="dropdown-btn" id="dropdownBtn">Select a Language ▾</button>
+      <ul class="dropdown-menu" id="dropdownMenu">
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>TypeScript</li>
+        <li>C++</li>
+      </ul>
+    </div>
+  </div>
+  <script src="q8_customDropdown.js"></script>
+</body>
+</html>

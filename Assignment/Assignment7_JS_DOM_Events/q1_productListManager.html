@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q1 - Dynamic Product List Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .input-row { display: flex; gap: 10px; margin-bottom: 16px; }
+    .input-row input { flex: 1; }
+    ul { list-style: none; padding: 0; }
+    li { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; border: 1px solid #e2e8f0; border-radius: 6px; margin-bottom: 8px; }
+    .actions { display: flex; gap: 8px; }
+    .edit-input { flex: 1; margin-right: 10px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Q1: Dynamic Product List Manager</h2>
+    <div class="input-row">
+      <input type="text" id="productInput" placeholder="Enter product name..." />
+      <button id="addProductBtn">Add Product</button>
+    </div>
+    <ul id="productList"></ul>
+  </div>
+  <script src="q1_productListManager.js"></script>
+</body>
+</html>

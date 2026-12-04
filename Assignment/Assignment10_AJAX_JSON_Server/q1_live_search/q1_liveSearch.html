@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q1 - Real-Time Live Search</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 650px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+    input { width: 100%; padding: 10px; box-sizing: border-box; margin-bottom: 12px; }
+    .product { display: flex; align-items: center; gap: 12px; padding: 10px; border-bottom: 1px solid #e2e8f0; }
+    .product img { width: 60px; height: 60px; object-fit: cover; border-radius: 6px; }
+    #loading { display: none; color: #4f46e5; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q1: Real-Time Live Search (Port 3001)</h2>
+    <input type="text" id="searchInput" placeholder="Search products..." />
+    <p id="loading">Loading...</p>
+    <div id="results"></div>
+  </main>
+  <script src="q1_liveSearch.js"></script>
+</body>
+</html>

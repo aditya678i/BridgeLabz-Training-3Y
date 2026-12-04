@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q4 - Special Offer Banner</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 700px; margin: auto; }
+    .banner { padding: 20px; border-radius: 8px; color: #fff; font-weight: bold; text-align: center; margin-bottom: 12px; }
+    .b1 { background: #4f46e5; }
+    .b2 { background: #059669; display: none; }
+    .b3 { background: #d97706; display: none; }
+    .b4 { background: #db2777; display: none; }
+    .b5 { background: #2563eb; display: none; }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    button { padding: 8px 14px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q4: Special Offer Banner</h2>
+    <section id="bannerContainer">
+      <div class="banner b1">🔥 Offer 1: 50% OFF on Full-Stack Courses!</div>
+      <div class="banner b2">🚀 Offer 2: Free Hosting for 1 Year!</div>
+      <div class="banner b3">🎉 Offer 3: Buy 1 Get 1 Free on E-Books!</div>
+      <div class="banner b4">⚡ Offer 4: Flash Sale Ends Tonight!</div>
+      <div class="banner b5">💎 Offer 5: VIP Membership Early Access!</div>
+    </section>
+    <div class="controls">
+      <button id="hideBtn">Hide</button>
+      <button id="showBtn">Show</button>
+      <button id="slideToggleBtn">Slide Up/Down</button>
+      <button id="fadeInBtn">Fade In</button>
+      <button id="fadeOutBtn">Fade Out</button>
+    </div>
+  </main>
+  <script src="q4_specialOfferBanner.js"></script>
+</body>
+</html>

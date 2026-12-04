@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q5 - College Timetable Viewer</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 650px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+    select { padding: 8px; margin-bottom: 16px; }
+    .class-card { padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q5: College Timetable Viewer (Port 3005)</h2>
+    <label for="daySelect">Select Weekday: </label>
+    <select id="daySelect">
+      <option value="Monday">Monday</option>
+      <option value="Tuesday">Tuesday</option>
+      <option value="Wednesday">Wednesday</option>
+      <option value="Thursday">Thursday</option>
+      <option value="Friday">Friday</option>
+      <option value="Saturday">Saturday</option>
+    </select>
+    <div id="timetableContainer"></div>
+  </main>
+  <script src="q5_timetableViewer.js"></script>
+</body>
+</html>

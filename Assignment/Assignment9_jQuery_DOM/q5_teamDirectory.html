@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q5 - Team Members Directory</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 750px; margin: auto; }
+    .department { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; padding: 16px; margin-bottom: 14px; }
+    .manager { font-weight: bold; color: #4f46e5; cursor: pointer; }
+    .employee { padding: 6px 10px; margin: 4px 0; border-radius: 4px; cursor: pointer; }
+    .contact-info { display: none; font-size: 13px; color: #059669; margin-left: 12px; }
+    .highlight { background: #fef08a; }
+    .sibling-highlight { background: #dbeafe; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q5: Team Members Directory</h2>
+    <button id="randomEmpBtn" style="margin-bottom:12px;">Highlight Random Employee Siblings</button>
+    <section class="department">
+      <h3 class="dept-title">Engineering Department (Click to style, <button class="toggle-team">Collapse/Expand</button>)</h3>
+      <div class="team-list">
+        <div class="manager">Manager: Alice Johnson</div>
+        <div class="employee">Bob Smith</div><div class="contact-info">bob@company.com</div>
+        <div class="employee">Charlie Brown</div><div class="contact-info">charlie@company.com</div>
+        <div class="employee">Diana Prince</div><div class="contact-info">diana@company.com</div>
+        <div class="employee">Evan Wright</div><div class="contact-info">evan@company.com</div>
+      </div>
+    </section>
+  </main>
+  <script src="q5_teamDirectory.js"></script>
+</body>
+</html>

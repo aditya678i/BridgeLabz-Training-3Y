@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q6 - Real-Time Table Filter</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    input { width: 100%; margin-bottom: 14px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 10px; border: 1px solid #e2e8f0; text-align: left; }
+    th { background: #f1f5f9; }
+    #noResults { display: none; text-align: center; color: #dc2626; font-weight: 600; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Q6: Real-Time Table Filter</h2>
+    <input type="text" id="searchInput" placeholder="Search by Name, Branch, or CGPA..." />
+    <table>
+      <thead>
+        <tr><th>Name</th><th>Branch</th><th>CGPA</th></tr>
+      </thead>
+      <tbody id="studentTableBody">
+        <tr><td>Aditya Singh</td><td>CSE</td><td>9.1</td></tr>
+        <tr><td>Riya Sharma</td><td>ECE</td><td>8.7</td></tr>
+        <tr><td>Karan Verma</td><td>IT</td><td>8.4</td></tr>
+        <tr><td>Neha Gupta</td><td>CSE</td><td>9.3</td></tr>
+        <tr><td>Arjun Patel</td><td>ME</td><td>7.9</td></tr>
+      </tbody>
+    </table>
+    <p id="noResults">No results found</p>
+  </div>
+  <script src="q6_tableFilter.js"></script>
+</body>
+</html>

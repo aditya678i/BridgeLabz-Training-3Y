@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q4 - Multi-API Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 700px; margin: auto; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { background: #fff; padding: 20px; border-radius: 8px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .skeleton { background: #e2e8f0; height: 32px; border-radius: 6px; animation: pulse 1.2s infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    #warningMsg { color: #b45309; background: #fef3c7; padding: 10px; border-radius: 6px; display: none; margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q4: Multi-API Dashboard (Port 3004)</h2>
+    <div id="warningMsg">Some data could not be loaded.</div>
+    <div class="grid">
+      <div class="card"><h3>Total Users</h3><div id="usersCount" class="skeleton"></div></div>
+      <div class="card"><h3>Total Orders</h3><div id="ordersCount" class="skeleton"></div></div>
+      <div class="card"><h3>Total Products</h3><div id="productsCount" class="skeleton"></div></div>
+    </div>
+  </main>
+  <script src="q4_multiApiDashboard.js"></script>
+</body>
+</html>

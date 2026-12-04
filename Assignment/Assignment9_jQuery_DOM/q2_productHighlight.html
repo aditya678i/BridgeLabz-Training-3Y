@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q2 - Product Highlight</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f1f5f9; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 900px; margin: auto; }
+    .product-card { background: #fff; padding: 16px; border-radius: 8px; border: 1px solid #cbd5e1; transition: 0.2s; cursor: pointer; }
+    .product-card.highlighted { background: #e0e7ff; border-color: #4f46e5; }
+    .details { display: none; font-size: 13px; color: #475569; margin-top: 8px; }
+    .fav-btn { cursor: pointer; font-size: 20px; border: none; background: none; color: #94a3b8; }
+    .fav-btn.selected { color: #ef4444; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2 style="text-align:center;">Q2: Product Highlight</h2>
+    <section class="product-grid">
+      <article class="product-card" data-discount="true" data-stock="in">
+        <h3>Wireless Headphones <button class="fav-btn" title="Favorite">♥</button></h3>
+        <p>$99 (20% Off)</p>
+        <p class="details">Bluetooth 5.3, 30h battery life.</p>
+      </article>
+      <article class="product-card" data-discount="false" data-stock="out">
+        <h3>Mechanical Keyboard <button class="fav-btn" title="Favorite">♥</button></h3>
+        <p>$120 (Out of Stock)</p>
+        <p class="details">RGB backlit, tactile switches.</p>
+      </article>
+      <article class="product-card" data-discount="true" data-stock="in">
+        <h3>Gaming Mouse <button class="fav-btn" title="Favorite">♥</button></h3>
+        <p>$45 (15% Off)</p>
+        <p class="details">16,000 DPI optical sensor.</p>
+      </article>
+      <article class="product-card" data-discount="false" data-stock="in">
+        <h3>USB-C Hub <button class="fav-btn" title="Favorite">♥</button></h3>
+        <p>$35</p>
+        <p class="details">7-in-1 HDMI &amp; SD Card Reader.</p>
+      </article>
+      <article class="product-card" data-discount="true" data-stock="out">
+        <h3>4K Webcam <button class="fav-btn" title="Favorite">♥</button></h3>
+        <p>$150 (10% Off - Out of Stock)</p>
+        <p class="details">Auto-focus with dual mic.</p>
+      </article>
+    </section>
+  </main>
+  <script src="q2_productHighlight.js"></script>
+</body>
+</html>

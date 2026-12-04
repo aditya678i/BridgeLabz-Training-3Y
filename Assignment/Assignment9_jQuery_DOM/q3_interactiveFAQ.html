@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q3 - Interactive FAQ</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 700px; margin: auto; }
+    .faq-item { background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; margin-bottom: 10px; padding: 14px; }
+    .faq-question { margin: 0; cursor: pointer; font-size: 16px; transition: color 0.2s; }
+    .faq-answer { display: none; margin-top: 10px; color: #334155; }
+    .faq-answer input { width: 100%; padding: 8px; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q3: Interactive FAQ (Double-click any question to collapse all)</h2>
+    <section class="faq-item">
+      <h3 class="faq-question">1. What is jQuery?</h3>
+      <div class="faq-answer">jQuery is a fast, small, and feature-rich JavaScript library.<input type="text" placeholder="Add a note..." /></div>
+    </section>
+    <section class="faq-item">
+      <h3 class="faq-question">2. How do I include jQuery?</h3>
+      <div class="faq-answer">You can include it via a CDN or download it locally.<input type="text" placeholder="Add a note..." /></div>
+    </section>
+    <section class="faq-item">
+      <h3 class="faq-question">3. What is $(document).ready()?</h3>
+      <div class="faq-answer">It ensures the DOM is fully loaded before running scripts.<input type="text" placeholder="Add a note..." /></div>
+    </section>
+    <section class="faq-item">
+      <h3 class="faq-question">4. Is jQuery still used?</h3>
+      <div class="faq-answer">Yes, many legacy and enterprise projects still rely on jQuery.<input type="text" placeholder="Add a note..." /></div>
+    </section>
+    <section class="faq-item">
+      <h3 class="faq-question">5. What is .noConflict()?</h3>
+      <div class="faq-answer">It releases the $ variable so multiple versions or libraries can coexist.<input type="text" placeholder="Add a note..." /></div>
+    </section>
+  </main>
+  <script src="q3_interactiveFAQ.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Q3 - Task Manager With Filters</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 24px; background: #f8fafc; }
+    main { max-width: 650px; margin: auto; background: #fff; padding: 20px; border-radius: 8px; }
+    select { padding: 8px; margin-bottom: 14px; }
+    .task-item { display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #e2e8f0; }
+    .done { text-decoration: line-through; color: #94a3b8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Q3: Task Manager With Filters (Port 3003)</h2>
+    <label for="filterSelect">Filter Tasks: </label>
+    <select id="filterSelect">
+      <option value="">All Tasks</option>
+      <option value="priority=Low">Low Priority</option>
+      <option value="priority=Medium">Medium Priority</option>
+      <option value="priority=High">High Priority</option>
+      <option value="completed=true">Completed</option>
+    </select>
+    <div id="taskList"></div>
+  </main>
+  <script src="q3_taskManager.js"></script>
+</body>
+</html>
